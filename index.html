@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fundación Iglesia 213 – Restaurando Vidas en Formosa</title>
+  <meta name="description" content="Fundación cristiana que trabaja en el interior de Formosa para la prevención y recuperación de adicciones. Impacto real, transparencia y fe como motor de transformación comunitaria." />
+  <meta name="keywords" content="fundación cristiana Formosa, adicciones Formosa, prevención drogas interior, ayuda familias Formosa, ONG Formosa" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVEGACION -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="nav-logo" aria-label="Fundacion Iglesia 213 - Inicio">
+        <span class="logo-icon">&#10022;</span>
+        <span class="logo-text">Fundacion <strong>Iglesia 213</strong></span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Menu principal">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#quienes-somos" class="nav-link">Quienes Somos</a>
+        <a href="#programas" class="nav-link">Programas</a>
+        <a href="#impacto" class="nav-link">Transparencia</a>
+        <a href="#colaborar" class="nav-link">Colaborar</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <a href="#colaborar" class="btn btn-nav" id="cta-nav">Apoya el Proyecto</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg-image" role="img" aria-label="Jovenes de la comunidad formosena reunidos"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Formosa, Argentina
+      </div>
+      <h1 class="hero-title">
+        Restaurando vidas y familias<br/>
+        <em>en el corazon de Formosa</em>
+      </h1>
+      <p class="hero-subtitle">
+        Desde la fe cristiana, trabajamos codo a codo con las comunidades mas vulnerables del interior provincial para prevenir las adicciones y acompanar la reconstruccion de cada vida, cada familia.
+      </p>
+      <div class="hero-ctas">
+        <a href="#colaborar" class="btn btn-primary" id="cta-hero-primary">Apoya nuestro trabajo</a>
+        <a href="#contacto" class="btn btn-secondary" id="cta-hero-secondary">Solicitar ayuda</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span>Conoce mas</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- EL PROBLEMA -->
+  <section class="problem-section" id="contexto">
+    <div class="container">
+      <div class="section-label">El contexto</div>
+      <h2 class="section-title">Una crisis silenciosa en el interior formoseno</h2>
+      <div class="problem-grid">
+        <div class="problem-text">
+          <p class="problem-lead">
+            El consumo de sustancias psicoactivas afecta con particular dureza a las comunidades rurales e indigenas del interior de Formosa. La distancia a los centros urbanos, la escasez de recursos especializados y la vulnerabilidad social crean un caldo de cultivo invisible para las adicciones.
+          </p>
+          <p>
+            Quien lee esto desde Buenos Aires, Cordoba o Rosario debe saber que intervenir aqui significa actuar donde el Estado llega tarde y donde una red comunitaria de confianza es, muchas veces, la unica puerta de entrada a la recuperacion.
+          </p>
+          <ul class="problem-list">
+            <li><span class="problem-icon">&#9888;</span> Aislamiento geografico que dificulta el acceso a centros de tratamiento</li>
+            <li><span class="problem-icon">&#9888;</span> Escasa oferta de servicios de salud mental en zonas rurales</li>
+            <li><span class="problem-icon">&#9888;</span> Alta vulnerabilidad socioeconomica en poblacion joven e indigena</li>
+            <li><span class="problem-icon">&#9888;</span> Familias sin contencion que reproducen el ciclo de la dependencia</li>
+          </ul>
+        </div>
+        <div class="problem-visual">
+          <div class="stat-card stat-card--accent">
+            <div class="stat-number">70%</div>
+            <div class="stat-desc">de las localidades del interior provincial carecen de servicios especializados en adicciones</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">1 de 4</div>
+            <div class="stat-desc">familias en zonas rurales formosenas conoce de cerca el impacto de las adicciones</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">+80%</div>
+            <div class="stat-desc">de quienes buscan ayuda recurren primero a sus comunidades de fe o redes vecinales</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METRICAS DE IMPACTO -->
+  <section class="metrics-section" id="metricas" aria-label="Nuestro impacto en numeros">
+    <div class="container">
+      <div class="metrics-header">
+        <div class="section-label light">Impacto real</div>
+        <h2 class="section-title light">Nuestros numeros hablan</h2>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-number" id="count-familias" data-target="340">340+</div>
+          <div class="metric-label">Familias acompanadas</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number" id="count-jovenes" data-target="720">720+</div>
+          <div class="metric-label">Jovenes atendidos</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number" id="count-talleres" data-target="95">95+</div>
+          <div class="metric-label">Talleres realizados</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number" id="count-localidades" data-target="12">12</div>
+          <div class="metric-label">Localidades alcanzadas</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINEAS DE ACCION -->
+  <section class="action-section" id="accion">
+    <div class="container">
+      <div class="section-label">Nuestra respuesta</div>
+      <h2 class="section-title">Como actuamos</h2>
+      <p class="section-subtitle">Desde la prevencion hasta la reintegracion, nuestro abordaje es integral y profundamente humano.</p>
+      <div class="action-cards">
+        <div class="action-card" id="linea-prevencion">
+          <div class="action-card-icon">&#128737;</div>
+          <h3>Prevencion Comunitaria</h3>
+          <p>Talleres en escuelas, clubes y espacios barriales que le dan a los jovenes herramientas para decir no antes de que la situacion se instale.</p>
+        </div>
+        <div class="action-card" id="linea-acompanamiento">
+          <div class="action-card-icon">&#129309;</div>
+          <h3>Acompanamiento Espiritual</h3>
+          <p>Grupos de contencion, consejeria personalizada y visitas domiciliarias para quienes atraviesan el proceso de recuperacion y sus familias.</p>
+        </div>
+        <div class="action-card" id="linea-capacitacion">
+          <div class="action-card-icon">&#128295;</div>
+          <h3>Capacitacion e Inclusion</h3>
+          <p>Oficios, herramientas laborales y acompanamiento para la reinsercion social de personas en proceso de recuperacion.</p>
+        </div>
+        <div class="action-card" id="linea-familias">
+          <div class="action-card-icon">&#127968;</div>
+          <h3>Atencion a Familias</h3>
+          <p>Espacios de apoyo para madres, padres y conyuges que viven de cerca la problematica de un ser querido en consumo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIENES SOMOS -->
+  <section id="quienes-somos" class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-col">
+          <div class="about-image-wrapper">
+            <div class="about-image" role="img" aria-label="Equipo de la Fundacion Iglesia 213"></div>
+          </div>
+          <div class="trust-seals">
+            <div class="seal-item">
+              <span class="seal-icon">&#9878;</span>
+              <div>
+                <span class="seal-title">Persona Juridica</span>
+                <span class="seal-value">N&#186; 0000 - Formosa</span>
+              </div>
+            </div>
+            <div class="seal-item">
+              <span class="seal-icon">&#128203;</span>
+              <div>
+                <span class="seal-title">CUIT</span>
+                <span class="seal-value">30-00000000-0</span>
+              </div>
+            </div>
+            <div class="seal-item">
+              <span class="seal-icon">&#10013;</span>
+              <div>
+                <span class="seal-title">Reg. Nacional de Cultos</span>
+                <span class="seal-value">N&#186; 000000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text-col">
+          <div class="section-label">Identidad</div>
+          <h2 class="section-title">Quienes somos</h2>
+          <div class="mvv-tabs" role="tablist">
+            <button class="mvv-tab active" id="tab-mision" role="tab" aria-selected="true" aria-controls="panel-mision">Mision</button>
+            <button class="mvv-tab" id="tab-vision" role="tab" aria-selected="false" aria-controls="panel-vision">Vision</button>
+            <button class="mvv-tab" id="tab-valores" role="tab" aria-selected="false" aria-controls="panel-valores">Valores</button>
+          </div>
+          <div class="mvv-panels">
+            <div class="mvv-panel active" id="panel-mision" role="tabpanel" aria-labelledby="tab-mision">
+              <p>Somos una fundacion de fe cristiana con arraigo profundo en el interior de Formosa. Nuestra mision es acompanar la restauracion integral de personas y familias afectadas por las adicciones, combinando el poder transformador del Evangelio con un abordaje profesional, territorial y sostenido en el tiempo.</p>
+            </div>
+            <div class="mvv-panel" id="panel-vision" role="tabpanel" aria-labelledby="tab-vision">
+              <p>Sonamos con comunidades del interior formoseno donde cada persona encuentre una red de contencion genuina, donde la adiccion no sea una condena y donde la fe, la familia y el trabajo sean los pilares de una vida plena y digna.</p>
+            </div>
+            <div class="mvv-panel" id="panel-valores" role="tabpanel" aria-labelledby="tab-valores">
+              <ul class="valores-list">
+                <li><strong>Fe activa:</strong> la conviccion cristiana como motor del servicio.</li>
+                <li><strong>Dignidad:</strong> cada persona merece ser tratada con respeto, sin importar su historia.</li>
+                <li><strong>Arraigo territorial:</strong> trabajamos desde adentro, conociendo el terreno.</li>
+                <li><strong>Transparencia:</strong> rendicion de cuentas como compromiso con quienes confian en nosotros.</li>
+                <li><strong>Integralidad:</strong> atencion espiritual, emocional, social y laboral.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="history-snippet">
+            <h3>Presencia territorial</h3>
+            <p>Fundada en <strong>[anio]</strong> en <strong>[localidad]</strong>, la Fundacion Iglesia 213 nacio de la necesidad urgente de actuar en municipios y parajes del interior de Formosa donde la problematica de las adicciones golpea sin red de contencion. Hoy cubrimos <strong>12 localidades</strong>, llegando tambien a parajes rurales e indigenas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section class="team-section" id="equipo">
+    <div class="container">
+      <div class="section-label">Las personas detras</div>
+      <h2 class="section-title">Nuestro equipo</h2>
+      <p class="section-subtitle">Rostros reales, compromiso genuino. Estas son las personas que hacen posible el trabajo dia a dia.</p>
+      <div class="team-grid">
+        <div class="team-card" id="miembro-director">
+          <div class="team-avatar" style="background: linear-gradient(135deg,#c8553d,#f28a30);">
+            <span>RG</span>
+          </div>
+          <div class="team-info">
+            <h4>Rvdo. [Nombre]</h4>
+            <span class="team-role">Director Ejecutivo - Pastor</span>
+            <p>Fundador de la institucion, con mas de [N] anios de trabajo comunitario en el interior formoseno.</p>
+          </div>
+        </div>
+        <div class="team-card" id="miembro-coordinador">
+          <div class="team-avatar" style="background: linear-gradient(135deg,#2e86ab,#48c774);">
+            <span>ML</span>
+          </div>
+          <div class="team-info">
+            <h4>[Nombre Coordinadora]</h4>
+            <span class="team-role">Coordinadora de Programas Sociales</span>
+            <p>Trabajadora social con experiencia en abordaje de adicciones y vulnerabilidad socio-territorial.</p>
+          </div>
+        </div>
+        <div class="team-card" id="miembro-operador">
+          <div class="team-avatar" style="background: linear-gradient(135deg,#6a4c93,#c77dff);">
+            <span>JT</span>
+          </div>
+          <div class="team-info">
+            <h4>[Nombre Operador]</h4>
+            <span class="team-role">Operador Comunitario - Zona Norte</span>
+            <p>Referente de confianza en comunidades indigenas y parajes rurales del norte provincial.</p>
+          </div>
+        </div>
+        <div class="team-card" id="miembro-psicologia">
+          <div class="team-avatar" style="background: linear-gradient(135deg,#1e6b45,#52b788);">
+            <span>AP</span>
+          </div>
+          <div class="team-info">
+            <h4>Lic. [Nombre]</h4>
+            <span class="team-role">Apoyo Profesional - Psicologia</span>
+            <p>Acompana los procesos de recuperacion con criterio clinico y profundo conocimiento del contexto local.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMAS -->
+  <section id="programas" class="programs-section">
+    <div class="container">
+      <div class="section-label">Que hacemos</div>
+      <h2 class="section-title">Programas y Proyectos</h2>
+      <p class="section-subtitle">Lineas de trabajo disenadas para un impacto medible y sostenible en la poblacion en riesgo.</p>
+      <div class="programs-list">
+
+        <div class="program-item" id="programa-prevencion">
+          <div class="program-number">01</div>
+          <div class="program-content">
+            <div class="program-header">
+              <h3>Prevencion Comunitaria</h3>
+              <span class="program-tag">Poblacion en riesgo</span>
+            </div>
+            <p>Talleres de prevencion integral en escuelas secundarias, centros juveniles, clubes barriales y organizaciones culturales. Abordamos el consumo problematico desde un enfoque de desarrollo humano: autoestima, proyecto de vida y habilidades socioemocionales.</p>
+            <div class="program-detail">
+              <div class="pd-item"><span>&#127919;</span> Poblacion objetivo: jovenes de 12 a 25 anios</div>
+              <div class="pd-item"><span>&#128205;</span> Cobertura: 12 localidades del interior</div>
+              <div class="pd-item"><span>&#128197;</span> Periodicidad: talleres mensuales por localidad</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-item" id="programa-acompanamiento">
+          <div class="program-number">02</div>
+          <div class="program-content">
+            <div class="program-header">
+              <h3>Acompanamiento e Integracion</h3>
+              <span class="program-tag">Contencion y recuperacion</span>
+            </div>
+            <p>Grupos de contencion semanales, consejeria espiritual individual y visitas domiciliarias para personas en proceso de recuperacion y sus entornos familiares. Articulamos con el sistema de salud local para derivaciones cuando es necesario.</p>
+            <div class="program-detail">
+              <div class="pd-item"><span>&#127919;</span> Poblacion objetivo: personas con consumo problematico y familias</div>
+              <div class="pd-item"><span>&#128205;</span> Cobertura: sede central y visitas a domicilio</div>
+              <div class="pd-item"><span>&#128197;</span> Periodicidad: continuado durante todo el anio</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-item" id="programa-capacitacion">
+          <div class="program-number">03</div>
+          <div class="program-content">
+            <div class="program-header">
+              <h3>Capacitacion e Inclusion Laboral</h3>
+              <span class="program-tag">Reinsercion social</span>
+            </div>
+            <p>Formacion en oficios (carpinteria, herreria, costura, huerta) y acompanamiento para la insercion laboral de personas que egresan de un proceso de recuperacion. La autonomia economica es un pilar fundamental de la reinsercion duradera.</p>
+            <div class="program-detail">
+              <div class="pd-item"><span>&#127919;</span> Poblacion objetivo: adultos en recuperacion (+18 anios)</div>
+              <div class="pd-item"><span>&#128205;</span> Cobertura: sede central con salidas comunitarias</div>
+              <div class="pd-item"><span>&#128197;</span> Periodicidad: cursos cuatrimestrales</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-item" id="programa-familias">
+          <div class="program-number">04</div>
+          <div class="program-content">
+            <div class="program-header">
+              <h3>Atencion a Familias</h3>
+              <span class="program-tag">Abordaje familiar</span>
+            </div>
+            <p>Espacios de apoyo y escucha activa para madres, padres, parejas e hijos de personas en consumo activo o en recuperacion. La familia es el primer entorno de cambio: cuando ella sana, el proceso individual se sostiene.</p>
+            <div class="program-detail">
+              <div class="pd-item"><span>&#127919;</span> Poblacion objetivo: entorno familiar directo</div>
+              <div class="pd-item"><span>&#128205;</span> Cobertura: presencial y acompanamiento telefonico</div>
+              <div class="pd-item"><span>&#128197;</span> Periodicidad: grupos semanales y guardia permanente</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSPARENCIA E IMPACTO -->
+  <section id="impacto" class="transparency-section">
+    <div class="container">
+      <div class="section-label">Rendicion de cuentas</div>
+      <h2 class="section-title">Transparencia e Impacto</h2>
+      <p class="section-subtitle">La confianza se construye con hechos. Aqui esta todo lo que necesitas para tomar una decision informada.</p>
+      <div class="transparency-grid">
+        <div class="trans-col">
+          <h3 class="trans-col-title">&#128196; Documentacion Institucional</h3>
+          <div class="doc-list">
+            <a href="#" class="doc-item" id="doc-memoria-2024" aria-label="Descargar Memoria Anual 2024">
+              <div class="doc-icon">PDF</div>
+              <div class="doc-info">
+                <span class="doc-name">Memoria Anual 2024</span>
+                <span class="doc-size">Proxim. disponible</span>
+              </div>
+              <span class="doc-arrow">&#8595;</span>
+            </a>
+            <a href="#" class="doc-item" id="doc-balance-2024" aria-label="Descargar Balance Contable 2024">
+              <div class="doc-icon">PDF</div>
+              <div class="doc-info">
+                <span class="doc-name">Balance Contable 2024</span>
+                <span class="doc-size">Proxim. disponible</span>
+              </div>
+              <span class="doc-arrow">&#8595;</span>
+            </a>
+            <a href="#" class="doc-item" id="doc-informe-2024" aria-label="Descargar Informe de Gestion 2024">
+              <div class="doc-icon">PDF</div>
+              <div class="doc-info">
+                <span class="doc-name">Informe de Gestion 2024</span>
+                <span class="doc-size">Proxim. disponible</span>
+              </div>
+              <span class="doc-arrow">&#8595;</span>
+            </a>
+          </div>
+        </div>
+        <div class="trans-col">
+          <h3 class="trans-col-title">&#128172; Historias de Vida</h3>
+          <div class="testimonials">
+            <div class="testimonial-card" id="testimonio-1">
+              <blockquote>
+                "Llegue al programa sin esperanza. Hoy tengo trabajo, tengo mi familia de vuelta, tengo una razon para levantarme. La fundacion fue el puente que necesitaba."
+              </blockquote>
+              <cite>Participante del programa, <em>localidad del interior</em></cite>
+            </div>
+            <div class="testimonial-card" id="testimonio-2">
+              <blockquote>
+                "Mi hijo estaba perdido. Los talleres de familia me ensenaron a acompanarlo sin destruirme yo. Gracias a ellos hoy somos una familia otra vez."
+              </blockquote>
+              <cite>Madre de participante</cite>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="funds-usage" id="uso-fondos">
+        <h3>En que se invierte cada peso?</h3>
+        <div class="pie-chart-wrapper">
+          <div class="pie-canvas-col">
+            <canvas id="pie-chart" width="300" height="300" aria-label="Grafico de torta: distribucion de fondos" role="img"></canvas>
+          </div>
+          <div class="pie-legend" id="pie-legend">
+            <div class="pie-legend-item" data-index="0">
+              <span class="pie-legend-dot" style="background:#40916c"></span>
+              <div class="pie-legend-text">
+                <span class="pie-legend-label">Programas y actividades comunitarias</span>
+                <span class="pie-legend-pct">65%</span>
+              </div>
+            </div>
+            <div class="pie-legend-item" data-index="1">
+              <span class="pie-legend-dot" style="background:#d4a017"></span>
+              <div class="pie-legend-text">
+                <span class="pie-legend-label">Equipo humano y formacion</span>
+                <span class="pie-legend-pct">20%</span>
+              </div>
+            </div>
+            <div class="pie-legend-item" data-index="2">
+              <span class="pie-legend-dot" style="background:#2e86ab"></span>
+              <div class="pie-legend-text">
+                <span class="pie-legend-label">Infraestructura y materiales</span>
+                <span class="pie-legend-pct">10%</span>
+              </div>
+            </div>
+            <div class="pie-legend-item" data-index="3">
+              <span class="pie-legend-dot" style="background:#c8553d"></span>
+              <div class="pie-legend-text">
+                <span class="pie-legend-label">Administracion y comunicacion</span>
+                <span class="pie-legend-pct">5%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ALIANZAS -->
+  <section class="allies-section" id="alianzas">
+    <div class="container">
+      <p class="allies-label">Articulamos con</p>
+      <div class="allies-row">
+        <div class="ally-logo" id="aliado-iglesias">Iglesias aliadas<br/>de Formosa</div>
+        <div class="ally-logo" id="aliado-municipio">Municipios<br/>del interior</div>
+        <div class="ally-logo" id="aliado-comedores">Red de<br/>Comedores</div>
+        <div class="ally-logo" id="aliado-salud">Centros de<br/>Salud locales</div>
+        <div class="ally-logo" id="aliado-ongs">ONG de<br/>la sociedad civil</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO COLABORAR -->
+  <section id="colaborar" class="collab-section">
+    <div class="container">
+      <div class="section-label">Involucrate</div>
+      <h2 class="section-title">Como colaborar</h2>
+      <p class="section-subtitle">Cada contribucion se convierte en talleres, acompanamiento y oportunidades concretas para quienes mas lo necesitan.</p>
+      <div class="collab-tabs-wrapper" role="tablist" aria-label="Tipos de colaboracion">
+        <button class="collab-tab active" id="tab-institucional" role="tab" aria-selected="true" aria-controls="panel-institucional">&#127970; Empresas e Instituciones</button>
+        <button class="collab-tab" id="tab-individual" role="tab" aria-selected="false" aria-controls="panel-individual">&#128100; Donantes Individuales</button>
+        <button class="collab-tab" id="tab-especie" role="tab" aria-selected="false" aria-controls="panel-especie">&#128230; Donaciones en Especie</button>
+      </div>
+      <div class="collab-panels">
+
+        <div class="collab-panel active" id="panel-institucional" role="tabpanel" aria-labelledby="tab-institucional">
+          <div class="collab-panel-grid">
+            <div>
+              <h3>Financiamiento institucional y RSE</h3>
+              <p>Si representas una empresa, fondo de inversion social o programa gubernamental, podes financiar un programa completo o una actividad especifica. Emitimos comprobantes legales y enviamos informes de impacto periodicos.</p>
+              <ul class="collab-list">
+                <li>&#10003; Apadrina un taller de oficios en una localidad del interior</li>
+                <li>&#10003; Financia una temporada completa de prevencion escolar</li>
+                <li>&#10003; Apoya el equipamiento de nuestra sede de atencion</li>
+                <li>&#10003; Informes de impacto detallados con cada rendicion</li>
+                <li>&#10003; Comprobante fiscal para deduccion de impuestos (segun personeria)</li>
+              </ul>
+              <a href="#contacto" class="btn btn-primary" id="cta-institucional">Quiero conocer mas</a>
+            </div>
+            <div class="collab-highlight">
+              <div class="highlight-icon">&#129309;</div>
+              <p>Inversion minima sugerida para apadrinar un proyecto especifico:</p>
+              <div class="collab-price">desde $50.000 ARS / mes</div>
+              <p class="collab-note">Adaptamos el formato segun el tamano y los objetivos de tu organizacion.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="collab-panel" id="panel-individual" role="tabpanel" aria-labelledby="tab-individual">
+          <div class="collab-panel-grid">
+            <div>
+              <h3>Donaciones individuales</h3>
+              <p>Cualquier contribucion importa. Podes elegir hacer una donacion unica o sumarte como sostenedor mensual de la fundacion.</p>
+              <div class="donation-amounts">
+                <button class="amount-btn" id="monto-500">$500</button>
+                <button class="amount-btn" id="monto-1000">$1.000</button>
+                <button class="amount-btn selected" id="monto-2000">$2.000</button>
+                <button class="amount-btn" id="monto-5000">$5.000</button>
+                <button class="amount-btn" id="monto-custom">Otro monto</button>
+              </div>
+              <div class="payment-methods">
+                <a href="https://mpago.la/XXXXXXX" class="btn btn-mp" id="btn-mercadopago" target="_blank" rel="noopener noreferrer">
+                  Donar con Mercado Pago
+                </a>
+                <div class="bank-transfer" id="datos-transferencia">
+                  <strong>Transferencia bancaria</strong>
+                  <span>CBU: 0000000000000000000000</span>
+                  <span>Alias: FUNDACION.213</span>
+                  <span>CUIT: 30-00000000-0</span>
+                </div>
+              </div>
+            </div>
+            <div class="collab-highlight">
+              <div class="highlight-icon">&#128153;</div>
+              <p>Con tu donacion mensual de $2.000 podes costear:</p>
+              <ul style="text-align:left;margin-top:1rem;list-style:disc;padding-left:1.5rem;color:inherit">
+                <li>Materiales para un taller de prevencion</li>
+                <li>Transporte de un operador comunitario</li>
+                <li>Apoyo a una familia en crisis durante un mes</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="collab-panel" id="panel-especie" role="tabpanel" aria-labelledby="tab-especie">
+          <div class="needs-grid">
+            <h3 style="grid-column:1/-1">Necesidades concretas</h3>
+            <div class="need-item" id="necesidad-materiales">
+              <span class="need-icon">&#129521;</span>
+              <div><strong>Materiales de construccion</strong><p>Para ampliar o refaccionar el espacio de atencion comunitaria.</p></div>
+            </div>
+            <div class="need-item" id="necesidad-insumos">
+              <span class="need-icon">&#128296;</span>
+              <div><strong>Insumos para talleres</strong><p>Herramientas, telas, semillas, papeleria y materiales didacticos.</p></div>
+            </div>
+            <div class="need-item" id="necesidad-tecnologia">
+              <span class="need-icon">&#128187;</span>
+              <div><strong>Equipamiento tecnologico</strong><p>Computadoras, proyectores y conectividad para los talleres de capacitacion.</p></div>
+            </div>
+            <div class="need-item" id="necesidad-alimentos">
+              <span class="need-icon">&#127869;</span>
+              <div><strong>Alimentos no perecederos</strong><p>Para sostener la copa de leche y los espacios de encuentro comunitario.</p></div>
+            </div>
+            <div class="need-item" id="necesidad-movilidad">
+              <span class="need-icon">&#128663;</span>
+              <div><strong>Movilidad</strong><p>Combustible o vehiculo para las visitas a comunidades alejadas.</p></div>
+            </div>
+            <div class="need-item" id="necesidad-medicamentos">
+              <span class="need-icon">&#128138;</span>
+              <div><strong>Botiquin y medicamentos basicos</strong><p>Para la atencion de emergencias menores en zonas sin acceso a salud.</p></div>
+            </div>
+          </div>
+          <p class="needs-note">Para coordinar una donacion en especie, <a href="#contacto">contactate con nosotros</a>.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-label light">Estamos aqui</div>
+          <h2 class="section-title light">Contacto y Asistencia</h2>
+          <div class="contact-items">
+            <div class="contact-item" id="contacto-whatsapp">
+              <div class="contact-item-icon">&#128172;</div>
+              <div>
+                <strong>Linea de Asistencia (WhatsApp)</strong>
+                <p>Para familias que necesitan ayuda urgente</p>
+                <a href="https://wa.me/549XXXXXXXXXX" class="contact-link" target="_blank" rel="noopener noreferrer">+54 9 XXX XXX-XXXX</a>
+              </div>
+            </div>
+            <div class="contact-item" id="contacto-email">
+              <div class="contact-item-icon">&#9993;</div>
+              <div>
+                <strong>Correo electronico</strong>
+                <a href="mailto:contacto@iglesia213.org.ar" class="contact-link">contacto@iglesia213.org.ar</a>
+              </div>
+            </div>
+            <div class="contact-item" id="contacto-ubicacion">
+              <div class="contact-item-icon">&#128205;</div>
+              <div>
+                <strong>Ubicacion</strong>
+                <p>[Direccion], [Localidad], Formosa, Argentina</p>
+              </div>
+            </div>
+            <div class="contact-item" id="contacto-redes">
+              <div class="contact-item-icon">&#128241;</div>
+              <div>
+                <strong>Redes Sociales</strong>
+                <div class="social-links">
+                  <a href="https://instagram.com/iglesia213" class="social-btn" id="link-instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+                  <a href="https://facebook.com/iglesia213" class="social-btn" id="link-facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-col">
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3>Escribinos</h3>
+            <div class="form-group" id="grupo-nombre">
+              <label for="nombre">Nombre completo / Organizacion *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre o el de tu organizacion" required />
+            </div>
+            <div class="form-group" id="grupo-email">
+              <label for="email">Correo electronico *</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+            </div>
+            <div class="form-group" id="grupo-tipo">
+              <label for="tipo">Tipo de contacto *</label>
+              <select id="tipo" name="tipo" required>
+                <option value="" disabled selected>Selecciona una opcion</option>
+                <option value="financiamiento">Quiero financiar un proyecto / Represento a una empresa u organizacion</option>
+                <option value="donacion">Quiero hacer una donacion individual</option>
+                <option value="ayuda">Necesito ayuda para mi o un familiar</option>
+                <option value="voluntariado">Quiero ser voluntario/a</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+            <div class="form-group" id="grupo-mensaje">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos tu consulta, propuesta o situacion..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="btn-enviar-formulario">Enviar mensaje</button>
+            <p class="form-disclaimer">Tu informacion es confidencial. No la compartimos con terceros.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="nav-logo">
+          <span class="logo-icon">&#10022;</span>
+          <span class="logo-text">Fundacion <strong>Iglesia 213</strong></span>
+        </a>
+        <p>Restaurando vidas y familias en el interior de Formosa desde la fe cristiana y el compromiso comunitario.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/iglesia213" aria-label="Instagram" target="_blank" rel="noopener noreferrer">IG</a>
+          <a href="https://facebook.com/iglesia213" aria-label="Facebook" target="_blank" rel="noopener noreferrer">FB</a>
+          <a href="https://wa.me/549XXXXXXXXXX" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">WA</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navegacion</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#quienes-somos">Quienes Somos</a></li>
+          <li><a href="#programas">Programas</a></li>
+          <li><a href="#impacto">Transparencia</a></li>
+          <li><a href="#colaborar">Colaborar</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-legal">
+        <h4>Informacion Legal</h4>
+        <ul>
+          <li>Persona Juridica N&#186; 0000</li>
+          <li>CUIT 30-00000000-0</li>
+          <li>Reg. Nac. de Cultos N&#186; 000000</li>
+          <li>[Localidad], Formosa, Argentina</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Fundacion Iglesia 213. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
